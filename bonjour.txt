@@ -1,1 +1,2 @@
 Bonjour,je m'appelle Nesrine et je suis en première année licence informatique.
+J'apprends à utiliser Git et Github.
